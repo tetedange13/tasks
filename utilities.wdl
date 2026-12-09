@@ -1478,7 +1478,7 @@ task anacoreUtilsMergeVCFCallers {
 		date: "2023-09-04"
 	}
 	input {
-		String path_exe = "gatk"
+		String path_exe = "anacoreUtilsMergeVCFCallersMobiDL.py"
 
 		Array[File] vcfS
 		Array[String] callerS = ["HaplotypeCaller", "DeepVariant"]
