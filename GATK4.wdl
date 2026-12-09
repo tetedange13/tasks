@@ -1737,7 +1737,7 @@ task updateVCFSequenceDictionary {
 		String path_exe = "gatk"
 
 		File refFasta
-		File refFai  # Required by tool
+		File refFai = refFasta + ".fai"  # Required by tool
 		File refDict  # Required by tool
 		File vcf
 		Boolean replaceDict = false
