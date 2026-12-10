@@ -28,7 +28,7 @@ task get_version {
 		String path_exe = "gatk"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "gatk4:4.6.1.0"
 	}
 
@@ -96,7 +96,7 @@ task splitIntervals {
 		Boolean intersectionRule = false
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "gatk4:4.6.1.0"
 	}
 
@@ -248,7 +248,7 @@ task baseRecalibrator {
 		Boolean intersectionRule = false
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "gatk4:4.6.1.0"
 	}
 
@@ -722,7 +722,7 @@ task leftAlignIndels {
 		Boolean bamMD5 = true
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "gatk4:4.6.1.0"
 	}
 
@@ -888,7 +888,7 @@ task haplotypeCaller {
 		String smithAndWaterman = "FASTEST_AVAILABLE"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "gatk4:4.6.1.0"
 	}
 
@@ -1288,7 +1288,7 @@ task variantFiltration  {
 		Map[String, String] filters
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "gatk4:4.6.1.0"
 	}
 
@@ -1500,7 +1500,7 @@ task bedToPicardIntervalList {
 		String? suffix = if bait then ".Bait" else ""
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "gatk4:4.6.1.0"
 	}
 	#String? baseName = if defined(name) then name else sub(basename(inBed),"(.*)\\.bed","$1")  # Output files names hard-written bellow
@@ -1624,7 +1624,7 @@ task collectInsertSizeMetrics {
 				String suffix = "_insertsize_metrics.txt"
 
 				Int threads = 1
-				Int memory = 2500
+				Int memory = 2400
 				String apptainer_img = "gatk4:4.6.1.0"
 		}
 
@@ -1750,7 +1750,7 @@ task updateVCFSequenceDictionary {
 		String suffix = ".ref_updated.vcf"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "gatk4:4.6.1.0"
 	}
 

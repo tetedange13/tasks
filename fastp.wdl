@@ -28,7 +28,7 @@ task get_version {
 		String path_exe = "fastp"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
         String apptainer_img = "fastp:0.23.4"
 	}
 
@@ -91,7 +91,7 @@ task fastp {
 		Boolean unpaired2 = false
 
 		Int threads = 24
-		Int memory = 2500
+		Int memory = 2400
         String apptainer_img = "fastp:0.23.4"
 	}
 

@@ -41,7 +41,7 @@ task findFiles {
 		Boolean executable = false
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -148,7 +148,7 @@ task convertBedToIntervals {
 		String ext =".intervals"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String? apptainer_img = "ubuntu:22.04"
 	}
 
@@ -231,7 +231,7 @@ task makeLink {
 		Boolean softLink = false
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -313,7 +313,7 @@ task concatenateFiles {
 		String ext = ".gz"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -422,7 +422,7 @@ task wget {
 		Array[String]? repReject
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -584,7 +584,7 @@ task gzip {
 		Boolean recursive = false
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -681,7 +681,7 @@ task sortgtf {
 		String subStringReplace = ".sorted.$1"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -756,7 +756,7 @@ task fai2bed {
 		String subStringReplace = ".bed"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -830,7 +830,7 @@ task nanoVar2Bed {
 		String subStringReplace = "_igv_sorted.bed"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -938,7 +938,7 @@ task bedPrimer2woutPrimer {
 		File bed
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -994,7 +994,7 @@ task getColumn {
 
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -1079,7 +1079,7 @@ task filterBEDOnName {
 		Int? nbCol
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -1149,7 +1149,7 @@ task printStringtoFile {
 		Boolean Append = false
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -1189,7 +1189,7 @@ task printSoftVersion {
 		Boolean Append = false
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 
@@ -1227,7 +1227,7 @@ task mkDir {
 		String outputPath = "."
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 	}
 
 	command <<<
@@ -1269,7 +1269,7 @@ task rm_files {
 		Array[String] files
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "ubuntu:22.04"
 	}
 
@@ -1319,7 +1319,7 @@ task suffixArray {
         String suffix
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "ubuntu:22.04"
 	}
 
@@ -1381,7 +1381,7 @@ task covReport {
 		String suffix = "_covreport.pdf"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "covReport:2"
 	}
 
@@ -1438,7 +1438,7 @@ task multiQC {
 		String suffix = "_multiqc"  # WARN: WithOUT extension here
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "multiqc:1.15"
 	}
 
@@ -1491,7 +1491,7 @@ task anacoreUtilsMergeVCFCallers {
 		String suffix = ".merged.vcf"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 2400
 		String apptainer_img = "anacore-utils:3.6.0"
 	}
 
