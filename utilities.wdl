@@ -1439,7 +1439,7 @@ task multiQC {
 
 		Int threads = 1
 		Int memory = 2500
-		String apptainer_img = "multiqc:1.35"
+		String apptainer_img = "multiqc:1.15"
 	}
 
 	String OutputFile = "~{outputPath}/~{subdir}/~{name}~{suffix}.html"

@@ -42,7 +42,7 @@ task computeGenomecov {
 
 		Int threads = 1
 		Int memory = 16000
-		String apptainer_img = "bedtools:2.31.1"
+		String apptainer_img = "bedtools:2.31.0"
 	}
 
 	String? baseName = if defined(name) then name else sub(basename(bam),subString,subStringReplace)
@@ -100,7 +100,7 @@ task computePoorCoverage {
 
 		Int threads = 1
 		Int memory = 16000
-		String apptainer_img = "bedtools:2.31.1"
+		String apptainer_img = "bedtools:2.31.0"
 	}
 
 	String? baseName = if defined(name) then name else sub(basename(genomecovFile),subString,subStringReplace)
@@ -159,7 +159,7 @@ task computePoorCoverageExtended {
 
 		Int threads = 1
 		Int memory = 16000
-		String apptainer_img = "bedtools:2.31.1"
+		String apptainer_img = "bedtools:2.31.0"
 	}
 
 	String? baseName = if defined(name) then name else sub(basename(genomecovFile),subString,subStringReplace)
@@ -230,7 +230,7 @@ task computePoorCoverageExtended {
 			category: 'Optional value'
 		}
 		apptainer_img: {
-			description: 'Sets the apptainer image you want to use [default: bedtools:2.31.1]',
+			description: 'Sets the apptainer image you want to use [default: bedtools:2.31.0]',
 			category: 'System'
 		}
 	}
@@ -260,7 +260,7 @@ task computeCoverage {
 
 		Int threads = 1
 		Int memory = 16000
-		String apptainer_img = "bedtools:2.31.1"
+		String apptainer_img = "bedtools:2.31.0"
 	}
 
 	String? baseName = if defined(name) then name else sub(basename(bedCovFile),subString,subStringReplace)
@@ -312,7 +312,7 @@ task computeCoverageClamms {
 
 		Int threads = 1
 		Int memory = 16000
-		String apptainer_img = "bedtools:2.31.1"
+		String apptainer_img = "bedtools:2.31.0"
 	}
 
 	String? baseName = if defined(name) then name else sub(basename(bedCovFile),subString,subStringReplace)
