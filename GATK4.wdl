@@ -417,7 +417,7 @@ task gatherBQSRReports {
 		String ext = ".bqsr.report"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 16000
 		String apptainer_img = "gatk4:4.6.2.0"
 	}
 
@@ -535,7 +535,7 @@ task applyBQSR {
 		Boolean bamMD5 = true
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 16000
 		String apptainer_img = "gatk4:4.6.2.0"
 	}
 
@@ -1069,7 +1069,7 @@ task gatherVcfs {
 		Boolean reorder = true
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 16000
 		String apptainer_img = "gatk4:4.6.2.0"
 	}
 
@@ -1174,7 +1174,7 @@ task splitVcfs {
 		Int max_records  = 500000
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 16000
 		String apptainer_img = "gatk4:4.6.2.0"
 	}
 
@@ -1402,7 +1402,7 @@ task mergeVcfs  {
 		String suffix = ".merge"
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 16000
 		String apptainer_img = "gatk4:4.6.2.0"
 	}
 
@@ -1561,7 +1561,7 @@ task collectHsMetrics {
 		Int coverageCap = 1000
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 16000
 		String apptainer_img = "gatk4:4.6.2.0"
 	}
 
@@ -1682,7 +1682,7 @@ task collectMultipleMetrics {
 				String suffix = "_multiple_metrics"
 
 				Int threads = 1
-				Int memory = 2500
+				Int memory = 16000
 				String apptainer_img = "gatk4:4.6.2.0"
 		}
 

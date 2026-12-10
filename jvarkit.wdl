@@ -96,7 +96,7 @@ task vcfpolyx {
 
 
 		Int threads = 1
-		Int memory = 2500
+		Int memory = 16000
 		String apptainer_img = "jvarkit:2026.04.30"
 	}
 
