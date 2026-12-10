@@ -99,7 +99,7 @@ task deepvariant {
 		
 		String model = "WES"
 
-		Int threads = 12
+		Int threads = 24
 		Int memory = 2500
 		String apptainer_img = "deepvariant:1.9.0"
 	}

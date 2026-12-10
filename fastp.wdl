@@ -90,7 +90,7 @@ task fastp {
 		Boolean unpaired1 = false
 		Boolean unpaired2 = false
 
-		Int threads = 1
+		Int threads = 24
 		Int memory = 2500
         String apptainer_img = "fastp:1.3.6"
 	}

@@ -93,7 +93,7 @@ task markdup {
 		Int? sortBufferSize
 		Int? bufferSize
 
-		Int threads = 1
+		Int threads = 24
 		Int memory = 2500
 		String apptainer_img = "sambamba:1.0.1"
 	}
@@ -222,7 +222,7 @@ task sort {
 
 		String? tempDir
 
-		Int threads = 1
+		Int threads = 24
 		Int memory = 2500
 		String apptainer_img = "sambamba:1.0.1"
 	}
@@ -342,7 +342,7 @@ task flagstat {
 		String subStringReplace = ""
 		String suffix = ".flagstat"
 
-		Int threads = 1
+		Int threads = 24
 		Int memory = 2500
 		String apptainer_img = "sambamba:1.0.1"
 	}

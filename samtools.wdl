@@ -90,7 +90,7 @@ task sort {
 		String? tag
 		File? refFasta
 
-		Int threads = 1
+		Int threads = 24
 		Int memory = 2500
 		String apptainer_img = "samtools:1.23.1"
 	}
