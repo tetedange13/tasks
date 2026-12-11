@@ -1427,10 +1427,11 @@ task multiQC {
 	input {
 		String path_exe = "multiqc"
 
-		String inputPath
+		String? inputPath
+		Array[File]? inputFiles
 		Boolean overwriteExisting = false  # WARN: MobiDL v1 use 'true' here
 		File? configFile  # If provided, run ONLY 'custom' metrix
-		Array[File?] tasksOut  # To force exec after given tasks
+		Array[File]? tasksOut  # To force exec after given tasks
 
 		String outputPath  = "."
 		String subdir = ""
@@ -1455,7 +1456,8 @@ task multiQC {
 			~{true="--force" false="" overwriteExisting} \
 			--filename "~{name}~{suffix}" \
 			--outdir "~{outputPath}/" \
-			"~{inputPath}/"
+			~{sep=" " inputFiles} \
+			~{inputPath + "/"}
 
 	>>>
 
