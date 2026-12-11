@@ -1,5 +1,7 @@
 # /!\ Before running tests: isolate task in 'temp.wdl'
 # /!\ For 'special' tests to work, have to use 'pytest --kwd --basetemp=/tmp'
+# /!\ To use local sing img, miniWDL expect 'docker___' prefix in filename and 'image_cache' defined in 'apptainer.cfg'
+
 
 - name: utilities multiQC
   tags:
@@ -10,3 +12,13 @@
   files:
     - path: out-miniwdl/out/outputFile/report_multiqc.html
       #md5sum: Cannot checksum HTML file
+
+- name: utilities anacoreUtilsMergeVCFCallers
+  tags:
+    - task_level
+    - utilities
+    - anacoreUtilsMergeVCFCallers
+  command: bash -c "mod=utilities tsk=anacoreUtilsMergeVCFCallers && miniwdl run -d out-miniwdl/. --no-cache --verbose --no-quant-check --cfg tests/slurm_apptainer.cfg --input tests/$mod/${tsk}_inputs.json --task $tsk ${mod}.wdl"
+  files:
+    - path: out-miniwdl/out/outputFile/hc.merged.vcf
+      #md5sum: Cannot checksum VCF file
