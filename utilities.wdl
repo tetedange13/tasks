@@ -1469,3 +1469,55 @@ task multiQC {
 		File outputFile = "~{OutputFile}"
 	}
 }
+
+task anacoreUtilsMergeVCFCallers {
+	meta {
+		author: "David BAUX"
+		email: "d-baux(at)chu-montpellier.fr"
+		version: "0.0.1"
+		date: "2023-09-04"
+	}
+	input {
+		String path_exe = "anacoreUtilsMergeVCFCallersMobiDL.py"
+
+		Array[File] vcfS
+		Array[String] callerS = ["HaplotypeCaller", "DeepVariant"]
+
+		String outputPath = "."
+		String subdir = ""
+		String? name
+		String subString = "\\.(vcf|bcf)(\\.gz)?$"
+		String subStringReplace = ""
+		String suffix = ".merged.vcf"
+
+		Int threads = 1
+		Int memory = 2400
+		String apptainer_img = "anacore-utils:3.6.0"
+	}
+
+	String? baseName = if defined(name) then name else sub(basename(vcfS[0]),subString,subStringReplace)
+	String OutputFile = "~{outputPath}/~{subdir}/~{baseName}~{suffix}"
+
+	command <<<
+
+		if [[ ! -d $(dirname "~{OutputFile}") ]]; then
+			mkdir -p $(dirname "~{OutputFile}")
+		fi
+
+		"~{path_exe}" \
+			-c ~{sep=' ' callerS} \
+			-i ~{sep=' ' vcfS} \
+			-o "~{OutputFile}"
+
+	>>>
+
+	runtime {
+		cpu: threads
+		requested_memory_mb_per_core: memory
+		container: "~{apptainer_img}"
+	}
+
+	output {
+		File outputFile = "~{OutputFile}"
+	}
+}
