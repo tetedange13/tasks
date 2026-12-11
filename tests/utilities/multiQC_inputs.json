@@ -1,5 +1,5 @@
 {
-  "inputFiles": ["/tmp/tests_wdl/Quality_smalltest/out-cromwell/coverage/smalltest.flagstat"],
+  "inputFiles": ["https://github.com/MobiDL/tests_dataset/raw/refs/heads/main/smallest/quality/sample.flagstat"],
   "apptainer_img": "quay.io/biocontainers/multiqc:1.15--pyhdfd78af_0",
   "threads": 1,
   "memory": 2500
